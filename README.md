@@ -43,8 +43,10 @@ Developed a dashboard to present important healthcare performance indicators, ma
 ### 1- Appointment distribution across branches: The analysis revealed that [Orbis_Health Ikeja] recorded the highest number of appointments at 6494 total appointments while [Orbis_Health Ring Road] had the lowest number of appointments at 1956 total appointment 
 ! [Branch_Performance] (<img width="1475" height="832" alt="branch by appoint pic" src="https://github.com/user-attachments/assets/a848a743-3046-47e9-8788-6a4a631c3646" />)
 
-### 2- Monthly Appointment Trend: [July] recorded the highest appointment volume with total appointment at [2280] while [December] recorded the lowest appointment volume 
-! [Monthly Trend] (<img width="925" height="312" alt="WhatsApp Image 2026-12-01 at 4 14 21 PM" src="https://github.com/user-attachments/assets/60926816-b594-477e-96e1-48931724307e" />)
+### 2- Monthly Appointment Trend: [July] recorded the highest appointment volume with total appointment at [2280] while [December] recorded the lowest appointment (volume <img width="576" height="308" alt="NEW2" src="https://github.com/user-attachments/assets/36c15fff-62de-4d59-9d65-309ca8e03f33" />)
+
+
+! [Monthly Trend] (
 
 3- Departmental no-show rate: [Obstetrics and Gynaecology] recorded the highest no-show rate at [8.6]%  
 
