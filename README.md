@@ -1,1 +1,38 @@
 # Healthcare-Performance-Analysis
+
+# Overview
+Orbis health is a healthcare data analytics project focused on examining hospital operations, appointment patterns and fincial  performance
+the project involved using Microsoft Excel, SQL, Power Bi to clean, analyze, and visualize healthcare data, with the aim of transforming data into meaningful insights that can support informed business decisions and improve healthcare service delivery.
+
+# Business Problem
+Healthcare facilities generate large volumes of operational and financial data. However, without proper analysis, it can be difficult to identify appointment trends, monitor operational efficiency, understand patients wait time, and evaluate finical performance.
+
+This project explores how data analysis can help address these challenges
+
+# Project Objectivies
+- Examine appointment trends across different branches and periods
+- Identify branches with the highest appointment volumes
+- Analyze appointment statuses and no show rates
+- Evaluate patient waiting time across all branches
+- Examine revenue collected and outstanding balance
+- Present Key Performance indicators through an interactive dashboard
+
+# Tools And Technologies
+- Microsoft Excel: Data cleaning, preparation And Exporation
+- SQL: Data querying And Analysis
+- Power Bi: Data visualization, KPI reporting, And Dashboard development.
+
+# Project Workflow
+1. Data cleaning- Microsoft Excel
+Prepared the raw healthcare data for analysis by reviewing data quality, checking inconsistencies, and organizing the data for further analysis
+
+2. Data Analysis- SQL
+Used SQL quires to explore the healthcare dataset and investigate appointment performance, branch activity, patient wating times, and financial indicators
+
+3. Data Visualization- Power Bi
+Developed a dashboard to present important healthcare performance indicators, making it easier to explore trends and monitor operational performance.
+
+# Key Business Questions 
+1. Which branches recorded the highest  
+
+
