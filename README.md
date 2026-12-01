@@ -41,6 +41,8 @@ Developed a dashboard to present important healthcare performance indicators, ma
 
 # Key findings
 ### 1- Appointment distribution across branches: The analysis revealed that [Orbis_Health Ikeja] recorded the highest number of appointments at 6494 total appointments while [Orbis_Health Ring Road] had the lowest number of appointments at 1956 total appointment 
-! [Branch_Performance] (
+! [Branch_Performance] (<img width="1475" height="832" alt="branch by appoint pic" src="https://github.com/user-attachments/assets/a848a743-3046-47e9-8788-6a4a631c3646" />)
+
+
 
 
