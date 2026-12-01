@@ -64,7 +64,15 @@ Developed a dashboard to present important healthcare performance indicators, ma
 
 3- Review underperforming branches like [Orbis_Health Ring Road]
 
-### 
+# Dashboard preview
+The power bi dashboard provides an interactive of Orbis health operations and finical performance 
+
+it presents key performance indicators, appointment trends, departmental no-show rates and finical metrics to support data driven decision making
+
+#[ORBIS_HEALTH DASHBOARD]
+(<img width="670" height="379" alt="DASH1" src="https://github.com/user-attachments/assets/03aab02a-9069-4e75-92f3-5084db52d153" />)
+
+
 
 
 
