@@ -46,6 +46,24 @@ Developed a dashboard to present important healthcare performance indicators, ma
 ### 2- Monthly Appointment Trend: [July] recorded the highest appointment volume with total appointment at [2280] while [December] recorded the lowest appointment volume 
 ! [Monthly Trend] (<img width="925" height="312" alt="WhatsApp Image 2026-12-01 at 4 14 21 PM" src="https://github.com/user-attachments/assets/60926816-b594-477e-96e1-48931724307e" />)
 
+3- Departmental no-show rate: [Obstetrics and Gynaecology] recorded the highest no-show rate at [8.6]%  
+
+4- Average patient waiting time: The analysis revealed the average waiting time for patients across department at [41.78]
+
+5- Revenue collected And Outstanding Balance: The analysis also revealed the values for the revenue collected at [782m] and outstanding at [148m]
+
+# Recommendations
+1: Reduce no_show rate in branches like " LABORATORY" by making a discount plan of every patient that completes their appoi
+nment schedule and by  encourging the staffs that work in that department behave accordingly and to be more calm with patien-
+ts in their department
+
+2: optimse staffing at high demand branches like " ORBIS_HEALTH IKEJA"
+
+3: Review underperforming branches like " ORBIS_HEALTH RINGROAD"
+<img width="1690" height="337" alt="image" src="https://github.com/user-attachments/assets/c9383a9c-0bd3-49b7-aee8-12b1775f611f" />
+
+
+
 
 
 
