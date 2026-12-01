@@ -53,18 +53,13 @@ Developed a dashboard to present important healthcare performance indicators, ma
 5- Revenue collected And Outstanding Balance: The analysis also revealed the values for the revenue collected at [782m] and outstanding at [148m]
 
 # Recommendations
-1: Reduce no_show rate in branches like " LABORATORY" by making a discount plan of every patient that completes their appoi
-nment schedule and by  encourging the staffs that work in that department behave accordingly and to be more calm with patien-
-ts in their department
+1- Reduce no-show rate in branches like [LABORATORY] by making a discount plan of every patient that completes their appointment and by encouraging the staff that work in departments with high no-show to behave accordingly with the patients and also to excise a calm behavior with them 
 
-2: optimse staffing at high demand branches like " ORBIS_HEALTH IKEJA"
+2- Optimize staffing at high demand branches like [Oebis_Health Ikeja] 
 
-3: Review underperforming branches like " ORBIS_HEALTH RINGROAD"
-<img width="1690" height="337" alt="image" src="https://github.com/user-attachments/assets/c9383a9c-0bd3-49b7-aee8-12b1775f611f" />
+3- Review underperforming branches like [Orbis_Health Ring Road]
 
-
-
-
+### 
 
 
 
