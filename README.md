@@ -33,6 +33,14 @@ Used SQL quires to explore the healthcare dataset and investigate appointment pe
 Developed a dashboard to present important healthcare performance indicators, making it easier to explore trends and monitor operational performance.
 
 # Key Business Questions 
-1. Which branches recorded the highest  
+1. Which branches recorded the highest number of appointments
+2. Which month recorded the highest appointments
+3. Which departments had the highest no-show rate
+4. What is the average patient waiting time across branches
+5. How much revenue was collected and what amount remained outstanding
+
+# Key findings
+### 1- Appointment distribution across branches: The analysis revealed that [Orbis_Health Ikeja] recorded the highest number of appointments at 6494 total appointments while [Orbis_Health Ring Road] had the lowest number of appointments at 1956 total appointment 
+! [Branch_Performance] (
 
 
